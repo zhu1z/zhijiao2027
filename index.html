@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24543f">
+  <meta name="description" content="支教2027志愿者招募报名表下载">
+  <title>支教2027</title>
+  <style>
+    :root { color-scheme: light; --green:#24543f; --ink:#24332b; --muted:#718078; --paper:#f5f7f3; }
+    * { box-sizing: border-box; }
+    body {
+      margin:0; min-height:100vh; display:flex; flex-direction:column;
+      background:var(--paper); color:var(--ink);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    header {
+      background:var(--green); color:white; padding:clamp(48px,10vw,100px) 24px 64px;
+      text-align:center;
+    }
+    .eyebrow { font-size:12px; letter-spacing:.22em; opacity:.78; margin:0 0 18px; }
+    h1 { font-size:clamp(38px,8vw,64px); letter-spacing:.06em; margin:0; font-weight:700; }
+    .slogan { margin:18px 0 0; color:#e0ebe3; font-size:clamp(14px,2.8vw,17px); letter-spacing:.08em; }
+    main { width:min(100% - 36px,620px); margin:-26px auto 56px; flex:1; }
+    .panel {
+      background:white; border:1px solid #e7ece7; border-radius:18px;
+      padding:clamp(24px,5vw,40px); box-shadow:0 12px 36px rgba(28,55,39,.07);
+    }
+    h2 { margin:0; font-size:24px; }
+    .intro { margin:12px 0 26px; color:var(--muted); line-height:1.8; font-size:14px; }
+    .file {
+      display:flex; align-items:center; gap:15px; padding:17px;
+      border:1px solid #e6ebe6; border-radius:13px; background:#fbfcfa;
+    }
+    .word-icon {
+      width:48px; height:54px; flex:none; display:grid; place-items:center;
+      border-radius:8px; background:#eaf1fb; color:#2762a5; font-weight:800; font-size:17px;
+    }
+    .file-name { font-weight:650; font-size:15px; overflow-wrap:anywhere; }
+    .file-meta { color:var(--muted); font-size:12px; margin-top:5px; }
+    .download {
+      display:flex; justify-content:center; align-items:center; gap:9px;
+      margin-top:18px; width:100%; min-height:52px; border-radius:11px;
+      background:var(--green); color:white; text-decoration:none; font-weight:650;
+      transition:background .18s, transform .18s;
+    }
+    .download:hover { background:#193e2e; transform:translateY(-1px); }
+    .download:focus-visible { outline:3px solid #9bbba5; outline-offset:3px; }
+    footer { text-align:center; color:#87938b; font-size:12px; padding:0 20px 28px; }
+    @media (max-width:420px) { .file { padding:14px; gap:12px; } .word-icon { width:42px; height:48px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">VOLUNTEER TEACHING PROGRAM</p>
+    <h1>支教2027</h1>
+    <p class="slogan">从一个人到一群人，从一棵树到一片林</p>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="form-title">
+      <h2 id="form-title">报名表</h2>
+      <p class="intro">感谢你关注支教2027。请下载报名表，按要求填写后，根据招募通知提交。</p>
+      <div class="file">
+        <div class="word-icon" aria-hidden="true">W</div>
+        <div>
+          <div class="file-name">支教2027报名表.docx</div>
+          <div class="file-meta">Microsoft Word 文档</div>
+        </div>
+      </div>
+      <a class="download" href="./files/支教2027报名表.docx" download>
+        <span aria-hidden="true">↓</span> 下载报名表
+      </a>
+    </section>
+  </main>
+
+  <footer>支教2027 · 志愿者招募</footer>
+</body>
+</html>
